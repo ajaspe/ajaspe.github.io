@@ -95,7 +95,7 @@ daily:
   - { date: "2026-12-14", count: 2 }
   - { date: "2026-12-15", count: 3 }
 pages:
-  "/": 2654
+  "/": 2655
   "/blog/": 1
   "/desk/": 119
   "/news/": 3
@@ -155,8 +155,8 @@ pages:
   "/publications/2026-JOCCH-m2lic.html": 2
   "/publications/2026-PATENT-ai_lidar_immersive_editing.html": 2
   "/publications/2026-Web3D-HGCalVis.html": 36
-  "/publications/2026-Web3D-PanoGS.html": 28
+  "/publications/2026-Web3D-PanoGS.html": 29
   "/research.html": 263
-  "/visual-computing-calendar/": 123
+  "/visual-computing-calendar/": 124
   "/visual-computing-resources/": 22
   "/visual-computing-survival-guide/": 49
